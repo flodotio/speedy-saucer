@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cw6l11rj18n4j"
-path="res://.godot/imported/ufoGreen.png-568b588f7fd0fa19ed1760b2807512b2.ctex"
+uid="uid://qdvsyy1ptmsi"
+path="res://.godot/imported/darkPurple.png-a2890265aaef9ea40ad485c455229e7e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://ufoGreen.png"
-dest_files=["res://.godot/imported/ufoGreen.png-568b588f7fd0fa19ed1760b2807512b2.ctex"]
+source_file="res://resources/darkPurple.png"
+dest_files=["res://.godot/imported/darkPurple.png-a2890265aaef9ea40ad485c455229e7e.ctex"]
 
 [params]
 

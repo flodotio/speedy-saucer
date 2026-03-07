@@ -1,18 +1,58 @@
 [gd_scene format=3 uid="uid://8ajgmq6hheuj"]
 
-[ext_resource type="Texture2D" uid="uid://bn1f6nj8wexf6" path="res://purple.png" id="1_3hls8"]
+[ext_resource type="Texture2D" uid="uid://bn1f6nj8wexf6" path="res://resources/purple.png" id="1_3hls8"]
 [ext_resource type="Script" uid="uid://dd33wljrx7xct" path="res://level.gd" id="1_hn12h"]
 [ext_resource type="PackedScene" uid="uid://dk10h1bcane41" path="res://player.tscn" id="2_hbghi"]
+[ext_resource type="PackedScene" uid="uid://hi8awyc1262e" path="res://maze.tscn" id="4_ihfcg"]
 
 [node name="Level1" type="Node2D" unique_id=12200504]
 script = ExtResource("1_hn12h")
 
-[node name="Background" type="TextureRect" parent="." unique_id=1232615808]
+[node name="Graphics" type="Node" parent="." unique_id=655753956]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="Graphics" unique_id=2073353909]
+layer = -1
+
+[node name="Background" type="TextureRect" parent="Graphics/CanvasLayer" unique_id=1232615808]
 z_index = -100
-offset_right = 1152.0
-offset_bottom = 648.0
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 texture = ExtResource("1_3hls8")
 stretch_mode = 1
 
+[node name="StartLabel" type="Label" parent="Graphics" unique_id=113953271]
+z_index = -40
+offset_left = 107.0
+offset_top = 33.0
+offset_right = 155.0
+offset_bottom = 56.0
+text = "START"
+
+[node name="GoalLabel" type="Label" parent="Graphics" unique_id=1184078988]
+z_index = -40
+offset_left = 1094.0
+offset_top = 699.0
+offset_right = 1138.0
+offset_bottom = 722.0
+text = "GOAL"
+
+[node name="TutorialLabel" type="Label" parent="Graphics" unique_id=1127734450]
+z_index = -40
+offset_left = 280.0
+offset_top = 28.0
+offset_right = 447.0
+offset_bottom = 77.0
+text = "Reach the goal!
+Don't leave the maze!"
+
 [node name="Player" parent="." unique_id=1928156229 instance=ExtResource("2_hbghi")]
-position = Vector2(241, 173)
+position = Vector2(212, 55)
+
+[node name="Maze" parent="." unique_id=2060006523 instance=ExtResource("4_ihfcg")]
+z_index = -50
+position = Vector2(108, 115)
+
+[connection signal="body_exited" from="Maze" to="." method="_on_maze_body_exited"]
