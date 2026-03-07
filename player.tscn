@@ -1,17 +1,21 @@
 [gd_scene format=3 uid="uid://dk10h1bcane41"]
 
-[ext_resource type="Texture2D" uid="uid://cw6l11rj18n4j" path="res://ufoGreen.png" id="1_4flbx"]
+[ext_resource type="Texture2D" uid="uid://cw6l11rj18n4j" path="res://resources/ufoGreen.png" id="1_4flbx"]
 [ext_resource type="Script" uid="uid://djbvu5cfw1t77" path="res://player.gd" id="1_onrkg"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_4flbx"]
-radius = 50.5
+radius = 18.333332
 
 [node name="Player" type="RigidBody2D" unique_id=1928156229]
 gravity_scale = 0.0
 script = ExtResource("1_onrkg")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1827404640]
+scale = Vector2(0.6, 0.6)
 texture = ExtResource("1_4flbx")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1962183069]
+scale = Vector2(0.6, 0.6)
 shape = SubResource("CircleShape2D_4flbx")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=741549972]

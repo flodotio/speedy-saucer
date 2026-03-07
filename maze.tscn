@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://hi8awyc1262e"]
+
+[ext_resource type="Texture2D" uid="uid://qdvsyy1ptmsi" path="res://resources/darkPurple.png" id="1_dj01w"]
+
+[node name="Maze" type="Area2D" unique_id=2060006523]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1524492023]
+polygon = PackedVector2Array(-89, -26, -95, 222, -96, 373, 102, 370, 98, 622, 588, 632, 588, 160, 924, 162, 967, 628, 1050, 627, 1090, 42, 399, 36, 394, 505, 262, 477, 271, 250, 73, 261, 77, -6, 159, -11, 164, -106, -83, -104)
+
+[node name="Polygon2D" type="Polygon2D" parent="." unique_id=774487534]
+texture_repeat = 2
+texture = ExtResource("1_dj01w")
+polygon = PackedVector2Array(-89, -26, -95, 222, -96, 373, 102, 370, 98, 622, 588, 632, 588, 160, 924, 162, 967, 628, 1050, 627, 1090, 42, 399, 36, 394, 505, 262, 477, 271, 250, 73, 261, 77, -6, 159, -11, 164, -106, -83, -104)
